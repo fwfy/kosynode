@@ -1,0 +1,18 @@
+{
+  "name": "kosynode",
+  "version": "1.0.0",
+  "description": "KOReader Sync Server implementation in TypeScript",
+  "main": "kosynode.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "fwfy",
+  "license": "ISC",
+  "dependencies": {
+    "@fwfy/futil": "^1.0.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6"
+  }
+}
